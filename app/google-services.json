@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "686338963547",
+    "firebase_url": "https://sahanerede-d6a56-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "sahanerede-d6a56",
+    "storage_bucket": "sahanerede-d6a56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686338963547:android:09299f8d6acd101d16677e",
+        "android_client_info": {
+          "package_name": "com.example.sahanerede"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBDCo0TvDHOvnfrmkBjuIEoKoxr3maQ1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
